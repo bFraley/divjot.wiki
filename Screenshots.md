@@ -5,3 +5,5 @@ If you would like to add a screenshot to this page, it's best that the image be 
 If you think your screenshot will be a cool edition to divjot, you should fork divjot and add or upload your image to resources/images/divjot-screenshots - and either host the image from your fork, or submit a pull request to include your screenshot in divjot's master branch.
 
 ***
+
+![divjot-screenshot](https://github.com/bFraley/divjot/blob/master/resources/images/divjot-screenshots/basic-list.png)
