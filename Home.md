@@ -1,3 +1,5 @@
+# Divjot Wiki
+
 The divjot wiki contains information on using, extending, and contributing to divjot.
 
 Feel free to post [screenshots](https://github.com/bFraley/divjot/wiki/Screenshots) or [write](https://github.com/bFraley/divjot/wiki/Usage-Posts) about cool things you're doing with divjot.
