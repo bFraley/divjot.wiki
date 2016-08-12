@@ -7,3 +7,5 @@ If you think your screenshot will be a cool edition to divjot, you should fork d
 ***
 
 ![divjot-screenshot](https://github.com/bFraley/divjot/blob/master/resources/images/divjot-screenshots/basic-list.png)
+
+![divjot-screenshot](https://github.com/bFraley/divjot/blob/master/resources/images/divjot-screenshots/10000-Stars.png)
