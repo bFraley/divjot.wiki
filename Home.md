@@ -7,4 +7,4 @@ Feel free to post screenshots or write about cool things you're doing with divjo
 New divjot feature development usually begins by prototyping code in divjot itself!
 For instance, here is a screenshot from when the `divjot_import` function was first written:
 
-![divjot screenshot photo](https://github.com/bFraley/divjot/resources/images/divjot-screenshots/divjot_import.png)
+![](https://github.com/bFraley/divjot/blob/master/resources/images/divjot-screenshots/divjot_import.png)
